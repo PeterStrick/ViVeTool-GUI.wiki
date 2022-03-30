@@ -1,5 +1,3 @@
-# Welcome to the ViVeTool-GUI wiki!
-
 ## Usage
 
 [Using ViVeTool GUI](https://github.com/PeterStrick/ViVeTool-GUI/wiki/Using-ViVeTool-GUI)
