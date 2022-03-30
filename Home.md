@@ -2,10 +2,10 @@
 
 ## Usage
 
-[Using ViVeTool GUI]()
+[Using ViVeTool GUI](https://github.com/PeterStrick/ViVeTool-GUI/wiki/Using-ViVeTool-GUI)
 
-[Using ViVeTool GUI - Feature Scanner]()
+[Using ViVeTool GUI - Feature Scanner](https://github.com/PeterStrick/ViVeTool-GUI/wiki/Using-ViVeTool-GUI---Feature-Scanner)
 
 ## Development
 
-[Build instructions]()
+[Build instructions](https://github.com/PeterStrick/ViVeTool-GUI/wiki/Build-Instructions)
