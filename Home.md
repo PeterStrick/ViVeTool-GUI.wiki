@@ -2,10 +2,10 @@
 
 ## Usage
 
-#### [Using ViVeTool GUI]()
+[Using ViVeTool GUI]()
 
-#### [Using ViVeTool GUI - Feature Scanner]()
+[Using ViVeTool GUI - Feature Scanner]()
 
 ## Development
 
-#### [Build instructions]()
+[Build instructions]()
