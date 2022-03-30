@@ -4,7 +4,7 @@
 
 #### [Using ViVeTool GUI]()
 
-#### [Using ViVeTool GUI - Featre Scanner]()
+#### [Using ViVeTool GUI - Feature Scanner]()
 
 ## Development
 
